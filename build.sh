@@ -1,0 +1,1 @@
+go build -o ~/.local/bin/raku ./cmd
